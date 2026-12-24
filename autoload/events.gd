@@ -1,0 +1,23 @@
+extends Node
+## Global event bus. Emit from anywhere, listen from anywhere.
+
+signal toast(text: String)
+signal big_message(title: String, subtitle: String)
+signal wallet_changed(cents: int)
+signal inventory_changed()
+signal xp_changed(xp: int, rank: int)
+signal clock_changed(day: int, minutes: float)
+signal local_player_spawned(player: Node)
+signal local_player_vehicle_changed(vehicle: Node)
+signal missions_changed()
+signal plots_changed()
+signal needs_changed(hunger: float, energy: float)
+signal interact_prompt(text: String)
+signal session_started()
+signal session_ended(reason: String)
+signal players_changed()
+signal open_shop(shop_id: String)
+signal open_creator(in_game: bool)
+signal settings_changed()
+signal carry_changed(item: String)
+signal radio_changed()

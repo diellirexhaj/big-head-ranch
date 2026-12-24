@@ -1,0 +1,70 @@
+{
+ "pine_tree_snow_chrislee": {
+  "id": "3pWKPFASEn-",
+  "title": "Pine Tree with Snow",
+  "author": "Chris Lee",
+  "licence": "CC-BY 3.0",
+  "glb": "https://static.poly.pizza/c31a676b-01da-4743-9556-9f95694be3d2.glb",
+  "ai": false,
+  "tris": 228,
+  "tags": [
+   "cone",
+   "evergreen",
+   "tamarack"
+  ],
+  "category": "Nature",
+  "file": "pine_tree_snow_chrislee.glb",
+  "page": "https://poly.pizza/m/3pWKPFASEn-"
+ },
+ "tractor_polygoogle": {
+  "id": "eiXGnD1wN5q",
+  "title": "Tractor",
+  "author": "Poly by Google",
+  "licence": "CC-BY 3.0",
+  "glb": "https://static.poly.pizza/060b24b3-5f9d-4cf7-8a7b-a71cac5d77be.glb",
+  "ai": false,
+  "tris": 2766,
+  "tags": [
+   "vehicle",
+   "agriculture",
+   "farming"
+  ],
+  "category": "Transport",
+  "file": "tractor_polygoogle.glb",
+  "page": "https://poly.pizza/m/eiXGnD1wN5q"
+ },
+ "wagon_polygoogle": {
+  "id": "9J0ma6qneqK",
+  "title": "Wagon",
+  "author": "Poly by Google",
+  "licence": "CC-BY 3.0",
+  "glb": "https://static.poly.pizza/730fa214-5c82-45e8-bd59-3785e6275396.glb",
+  "ai": false,
+  "tris": 7356,
+  "tags": [
+   "cart",
+   "vehicle",
+   "pull"
+  ],
+  "category": "Objects",
+  "file": "wagon_polygoogle.glb",
+  "page": "https://poly.pizza/m/9J0ma6qneqK"
+ },
+ "snowy_trees_melchior": {
+  "id": "4yANmlVa-5p",
+  "title": "Snowy Trees",
+  "author": "Daniel Melchior",
+  "licence": "CC-BY 3.0",
+  "glb": "https://static.poly.pizza/e7bdea52-18da-4c4d-955d-363af4cd9cdd.glb",
+  "ai": false,
+  "tris": 484,
+  "tags": [
+   "arctic",
+   "egret",
+   "snowbird"
+  ],
+  "category": "Nature",
+  "file": "snowy_trees_melchior.glb",
+  "page": "https://poly.pizza/m/4yANmlVa-5p"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "kay_post_lantern": {
+  "id": "ZSQ65S4lEu",
+  "title": "Post Lantern",
+  "author": "Kay Lousberg",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/41095798-4ff6-4567-8654-026703a51f32.glb",
+  "ai": false,
+  "tris": 96,
+  "tags": [
+   "Lantern",
+   "Street Light",
+   "Lighting"
+  ],
+  "category": "Furniture & Decor",
+  "file": "kay_post_lantern.glb",
+  "page": "https://poly.pizza/m/ZSQ65S4lEu"
+ },
+ "kay_hanging_lantern": {
+  "id": "3jzk3YShv1",
+  "title": "Hanging Lantern",
+  "author": "Kay Lousberg",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/31b8c80d-3607-4f84-a857-749419e4742e.glb",
+  "ai": false,
+  "tris": 472,
+  "tags": [
+   "Lantern",
+   "Lighting",
+   "Street Lamp"
+  ],
+  "category": "Furniture & Decor",
+  "file": "kay_hanging_lantern.glb",
+  "page": "https://poly.pizza/m/3jzk3YShv1"
+ },
+ "kay_fence": {
+  "id": "aE3GIx8jIH",
+  "title": "Fence",
+  "author": "Kay Lousberg",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/aaa6267c-5585-42aa-9b74-674856b0fa12.glb",
+  "ai": false,
+  "tris": 380,
+  "tags": [
+   "Fence",
+   "Barrier",
+   "Railing"
+  ],
+  "category": "Furniture & Decor",
+  "file": "kay_fence.glb",
+  "page": "https://poly.pizza/m/aE3GIx8jIH"
+ },
+ "kay_iron_fence": {
+  "id": "MDROOJeCSQ",
+  "title": "Iron Fence",
+  "author": "Kay Lousberg",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/855af210-d032-4527-82df-16b88fc97fb9.glb",
+  "ai": false,
+  "tris": 312,
+  "tags": [
+   "Fence",
+   "Metal",
+   "Barrier"
+  ],
+  "category": "Furniture & Decor",
+  "file": "kay_iron_fence.glb",
+  "page": "https://poly.pizza/m/MDROOJeCSQ"
+ }
+}

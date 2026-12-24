@@ -1,0 +1,1515 @@
+{
+ "_conventions": {
+  "axes": "Godot: +Y up, -Z forward (front / working side / bite side faces -Z unless bite_dir says otherwise), metres",
+  "origin": "origin = the point the hand grips; attach the item root to the hand bone at the grip and rotate only",
+  "long_tools": "handle along +Y, working end at the top (+Y), blade / scoop / reel faces -Z",
+  "fish": "held by the tail end (origin at the narrow tail base), body points +Y (head up), flanks face +-Z",
+  "food_stages": "<name>.glb (whole) -> <name>_bite1.glb -> <name>_bite2.glb, same origin and orientation",
+  "character_note": "character parts face +Z in Godot; rotate items 180 deg about Y if the hand faces +Z",
+  "emissive": "no item uses the 'bulb' material"
+ },
+ "items": {
+  "axe": {
+   "file": "axe.glb",
+   "kind": "tool",
+   "size": [
+    0.077,
+    0.875,
+    0.278
+   ],
+   "grip": "Fist round the handle 1/3 up from the butt; head on top, cutting edge faces -Z",
+   "hold_hint": "two_hands",
+   "tris": 1000,
+   "aabb_min": [
+    -0.0387,
+    -0.275,
+    -0.173
+   ],
+   "aabb_max": [
+    0.0387,
+    0.6,
+    0.105
+   ],
+   "materials": [
+    "wood",
+    "darkwood",
+    "red",
+    "metal",
+    "darkmetal"
+   ]
+  },
+  "feed_bucket": {
+   "file": "feed_bucket.glb",
+   "kind": "tool",
+   "size": [
+    0.237,
+    0.345,
+    0.235
+   ],
+   "grip": "Fist round the wooden grip on the bail (origin = grip centre); bucket hangs below",
+   "hold_hint": "one_hand_low",
+   "tris": 1438,
+   "aabb_min": [
+    -0.1187,
+    -0.33,
+    -0.1175
+   ],
+   "aabb_max": [
+    0.1187,
+    0.0152,
+    0.1175
+   ],
+   "materials": [
+    "metal",
+    "darkmetal",
+    "feed",
+    "corn",
+    "wood"
+   ]
+  },
+  "fishing_rod": {
+   "file": "fishing_rod.glb",
+   "kind": "tool",
+   "size": [
+    0.143,
+    1.46,
+    0.151
+   ],
+   "grip": "Fist round the cork just below the reel seat; tip at +Y, reel hangs on the -Z side",
+   "hold_hint": "one_hand_up",
+   "tris": 1496,
+   "aabb_min": [
+    -0.0409,
+    -0.181,
+    -0.127
+   ],
+   "aabb_max": [
+    0.1026,
+    1.279,
+    0.0238
+   ],
+   "materials": [
+    "dark",
+    "cork",
+    "darkmetal",
+    "rod",
+    "metal",
+    "red",
+    "cream"
+   ]
+  },
+  "hammer": {
+   "file": "hammer.glb",
+   "kind": "tool",
+   "size": [
+    0.074,
+    0.44,
+    0.223
+   ],
+   "grip": "Fist round the handle 1/3 up from the butt; head on top, striking face to -Z",
+   "hold_hint": "one_hand_up",
+   "tris": 928,
+   "aabb_min": [
+    -0.037,
+    -0.139,
+    -0.108
+   ],
+   "aabb_max": [
+    0.037,
+    0.301,
+    0.115
+   ],
+   "materials": [
+    "wood",
+    "darkwood",
+    "darkmetal",
+    "metal"
+   ]
+  },
+  "hoe": {
+   "file": "hoe.glb",
+   "kind": "tool",
+   "size": [
+    0.21,
+    1.179,
+    0.162
+   ],
+   "grip": "Fist round the handle 1/3 up from the butt; blade on top, blade faces -Z",
+   "hold_hint": "two_hands",
+   "tris": 1108,
+   "aabb_min": [
+    -0.105,
+    -0.39,
+    -0.139
+   ],
+   "aabb_max": [
+    0.105,
+    0.7886,
+    0.023
+   ],
+   "materials": [
+    "wood",
+    "darkwood",
+    "darkmetal",
+    "metal"
+   ]
+  },
+  "seed_pouch": {
+   "file": "seed_pouch.glb",
+   "kind": "tool",
+   "size": [
+    0.134,
+    0.176,
+    0.118
+   ],
+   "grip": "Pinch the gathered neck above the drawstring; bag hangs below",
+   "hold_hint": "one_hand_low",
+   "tris": 1008,
+   "aabb_min": [
+    -0.0657,
+    -0.144,
+    -0.0635
+   ],
+   "aabb_max": [
+    0.0687,
+    0.032,
+    0.0545
+   ],
+   "materials": [
+    "cloth",
+    "string",
+    "patch",
+    "leafgreen",
+    "darkwood"
+   ]
+  },
+  "snow_shovel": {
+   "file": "snow_shovel.glb",
+   "kind": "tool",
+   "size": [
+    0.4,
+    1.237,
+    0.12
+   ],
+   "grip": "Lead hand on the shaft 1/3 up (origin); D-grip at the bottom (y -0.42) for the 2nd hand; scoop on top facing -Z",
+   "hold_hint": "two_hands",
+   "tris": 1272,
+   "aabb_min": [
+    -0.2,
+    -0.4412,
+    -0.0958
+   ],
+   "aabb_max": [
+    0.2,
+    0.796,
+    0.024
+   ],
+   "materials": [
+    "wood",
+    "dark",
+    "shovel",
+    "metal"
+   ]
+  },
+  "watering_can": {
+   "file": "watering_can.glb",
+   "kind": "tool",
+   "size": [
+    0.208,
+    0.319,
+    0.391
+   ],
+   "grip": "Fist round the top of the arched handle (origin on the handle bar); spout points -Z",
+   "hold_hint": "one_hand_low",
+   "tris": 1408,
+   "aabb_min": [
+    -0.104,
+    -0.302,
+    -0.3296
+   ],
+   "aabb_max": [
+    0.104,
+    0.0169,
+    0.0615
+   ],
+   "materials": [
+    "cangreen",
+    "gold",
+    "water",
+    "dark"
+   ]
+  },
+  "burger": {
+   "file": "burger.glb",
+   "kind": "food",
+   "size": [
+    0.15,
+    0.114,
+    0.154
+   ],
+   "grip": "Fingers on the back edge (+Z side) at mid height; bites come out of the -Z side",
+   "hold_hint": "one_hand_up",
+   "tris": 968,
+   "aabb_min": [
+    -0.075,
+    -0.056,
+    -0.1431
+   ],
+   "aabb_max": [
+    0.075,
+    0.0584,
+    0.0111
+   ],
+   "materials": [
+    "bun",
+    "patty",
+    "cheese",
+    "lettuce",
+    "tomato",
+    "seed"
+   ],
+   "bite_dir": [
+    0,
+    0,
+    -1
+   ],
+   "stage": 0,
+   "stages": [
+    "burger.glb",
+    "burger_bite1.glb",
+    "burger_bite2.glb"
+   ]
+  },
+  "burger_bite1": {
+   "file": "burger_bite1.glb",
+   "kind": "food",
+   "size": [
+    0.15,
+    0.114,
+    0.144
+   ],
+   "grip": "Fingers on the back edge (+Z side) at mid height; bites come out of the -Z side",
+   "hold_hint": "one_hand_up",
+   "tris": 1412,
+   "aabb_min": [
+    -0.075,
+    -0.056,
+    -0.1333
+   ],
+   "aabb_max": [
+    0.075,
+    0.0584,
+    0.0111
+   ],
+   "materials": [
+    "bun",
+    "crumb",
+    "patty",
+    "meat",
+    "cheese",
+    "lettuce",
+    "tomato",
+    "seed"
+   ],
+   "bite_dir": [
+    0,
+    0,
+    -1
+   ],
+   "stage": 1,
+   "stages": [
+    "burger.glb",
+    "burger_bite1.glb",
+    "burger_bite2.glb"
+   ]
+  },
+  "burger_bite2": {
+   "file": "burger_bite2.glb",
+   "kind": "food",
+   "size": [
+    0.15,
+    0.112,
+    0.132
+   ],
+   "grip": "Fingers on the back edge (+Z side) at mid height; bites come out of the -Z side",
+   "hold_hint": "one_hand_up",
+   "tris": 1390,
+   "aabb_min": [
+    -0.075,
+    -0.056,
+    -0.1211
+   ],
+   "aabb_max": [
+    0.075,
+    0.0561,
+    0.0111
+   ],
+   "materials": [
+    "bun",
+    "crumb",
+    "patty",
+    "meat",
+    "cheese",
+    "lettuce",
+    "tomato",
+    "seed"
+   ],
+   "bite_dir": [
+    0,
+    0,
+    -1
+   ],
+   "stage": 2,
+   "stages": [
+    "burger.glb",
+    "burger_bite1.glb",
+    "burger_bite2.glb"
+   ]
+  },
+  "carrot_snack": {
+   "file": "carrot_snack.glb",
+   "kind": "food",
+   "size": [
+    0.057,
+    0.222,
+    0.052
+   ],
+   "grip": "Fist round the fat top end just above the leaves; tip points +Y and is bitten first",
+   "hold_hint": "one_hand_up",
+   "tris": 432,
+   "aabb_min": [
+    -0.0259,
+    -0.0802,
+    -0.0259
+   ],
+   "aabb_max": [
+    0.0307,
+    0.142,
+    0.0259
+   ],
+   "materials": [
+    "carrot",
+    "leafgreen"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 0,
+   "stages": [
+    "carrot_snack.glb",
+    "carrot_snack_bite1.glb",
+    "carrot_snack_bite2.glb"
+   ]
+  },
+  "carrot_snack_bite1": {
+   "file": "carrot_snack_bite1.glb",
+   "kind": "food",
+   "size": [
+    0.057,
+    0.18,
+    0.052
+   ],
+   "grip": "Fist round the fat top end just above the leaves; tip points +Y and is bitten first",
+   "hold_hint": "one_hand_up",
+   "tris": 444,
+   "aabb_min": [
+    -0.0259,
+    -0.0802,
+    -0.0259
+   ],
+   "aabb_max": [
+    0.0307,
+    0.1001,
+    0.0259
+   ],
+   "materials": [
+    "carrot",
+    "carrotcut",
+    "leafgreen"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 1,
+   "stages": [
+    "carrot_snack.glb",
+    "carrot_snack_bite1.glb",
+    "carrot_snack_bite2.glb"
+   ]
+  },
+  "carrot_snack_bite2": {
+   "file": "carrot_snack_bite2.glb",
+   "kind": "food",
+   "size": [
+    0.056,
+    0.112,
+    0.052
+   ],
+   "grip": "Fist round the fat top end just above the leaves; tip points +Y and is bitten first",
+   "hold_hint": "one_hand_up",
+   "tris": 370,
+   "aabb_min": [
+    -0.0259,
+    -0.0802,
+    -0.0259
+   ],
+   "aabb_max": [
+    0.0306,
+    0.0323,
+    0.0259
+   ],
+   "materials": [
+    "carrot",
+    "carrotcut",
+    "leafgreen"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 2,
+   "stages": [
+    "carrot_snack.glb",
+    "carrot_snack_bite1.glb",
+    "carrot_snack_bite2.glb"
+   ]
+  },
+  "cocoa_mug": {
+   "file": "cocoa_mug.glb",
+   "kind": "food",
+   "size": [
+    0.113,
+    0.138,
+    0.193
+   ],
+   "grip": "Fingers through the handle loop (origin = loop centre); mug body sits on the -Z side; sip from the top",
+   "hold_hint": "one_hand_up",
+   "tris": 1356,
+   "aabb_min": [
+    -0.0564,
+    -0.066,
+    -0.1551
+   ],
+   "aabb_max": [
+    0.0564,
+    0.0722,
+    0.038
+   ],
+   "materials": [
+    "red",
+    "white",
+    "holly",
+    "cocoa",
+    "marshmallow",
+    "pinkmallow"
+   ],
+   "stage": 0,
+   "stages": [
+    "cocoa_mug.glb",
+    "cocoa_mug_bite1.glb",
+    "cocoa_mug_bite2.glb"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ]
+  },
+  "cocoa_mug_bite1": {
+   "file": "cocoa_mug_bite1.glb",
+   "kind": "food",
+   "size": [
+    0.113,
+    0.123,
+    0.193
+   ],
+   "grip": "Fingers through the handle loop (origin = loop centre); mug body sits on the -Z side; sip from the top",
+   "hold_hint": "one_hand_up",
+   "tris": 1156,
+   "aabb_min": [
+    -0.0564,
+    -0.066,
+    -0.1551
+   ],
+   "aabb_max": [
+    0.0564,
+    0.0572,
+    0.038
+   ],
+   "materials": [
+    "red",
+    "white",
+    "holly",
+    "cocoa",
+    "marshmallow",
+    "pinkmallow"
+   ],
+   "stage": 1,
+   "stages": [
+    "cocoa_mug.glb",
+    "cocoa_mug_bite1.glb",
+    "cocoa_mug_bite2.glb"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ]
+  },
+  "cocoa_mug_bite2": {
+   "file": "cocoa_mug_bite2.glb",
+   "kind": "food",
+   "size": [
+    0.113,
+    0.123,
+    0.193
+   ],
+   "grip": "Fingers through the handle loop (origin = loop centre); mug body sits on the -Z side; sip from the top",
+   "hold_hint": "one_hand_up",
+   "tris": 956,
+   "aabb_min": [
+    -0.0564,
+    -0.066,
+    -0.1551
+   ],
+   "aabb_max": [
+    0.0564,
+    0.0572,
+    0.038
+   ],
+   "materials": [
+    "red",
+    "white",
+    "holly",
+    "cocoa"
+   ],
+   "stage": 2,
+   "stages": [
+    "cocoa_mug.glb",
+    "cocoa_mug_bite1.glb",
+    "cocoa_mug_bite2.glb"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ]
+  },
+  "gingerbread_man": {
+   "file": "gingerbread_man.glb",
+   "kind": "food",
+   "size": [
+    0.153,
+    0.16,
+    0.021
+   ],
+   "grip": "Pinch the lower body between the legs; cookie upright, face toward -Z, head bitten first",
+   "hold_hint": "one_hand_up",
+   "tris": 1488,
+   "aabb_min": [
+    -0.0785,
+    -0.034,
+    -0.0128
+   ],
+   "aabb_max": [
+    0.0745,
+    0.126,
+    0.0085
+   ],
+   "materials": [
+    "ginger",
+    "icing",
+    "pupil",
+    "shine",
+    "blush",
+    "red",
+    "leafgreen"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 0,
+   "stages": [
+    "gingerbread_man.glb",
+    "gingerbread_man_bite1.glb",
+    "gingerbread_man_bite2.glb"
+   ]
+  },
+  "gingerbread_man_bite1": {
+   "file": "gingerbread_man_bite1.glb",
+   "kind": "food",
+   "size": [
+    0.153,
+    0.153,
+    0.021
+   ],
+   "grip": "Pinch the lower body between the legs; cookie upright, face toward -Z, head bitten first",
+   "hold_hint": "one_hand_up",
+   "tris": 1464,
+   "aabb_min": [
+    -0.0785,
+    -0.034,
+    -0.0128
+   ],
+   "aabb_max": [
+    0.0745,
+    0.1191,
+    0.0085
+   ],
+   "materials": [
+    "ginger",
+    "cookie",
+    "icing",
+    "pupil",
+    "shine",
+    "blush",
+    "red",
+    "leafgreen"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 1,
+   "stages": [
+    "gingerbread_man.glb",
+    "gingerbread_man_bite1.glb",
+    "gingerbread_man_bite2.glb"
+   ]
+  },
+  "gingerbread_man_bite2": {
+   "file": "gingerbread_man_bite2.glb",
+   "kind": "food",
+   "size": [
+    0.124,
+    0.102,
+    0.021
+   ],
+   "grip": "Pinch the lower body between the legs; cookie upright, face toward -Z, head bitten first",
+   "hold_hint": "one_hand_up",
+   "tris": 984,
+   "aabb_min": [
+    -0.0785,
+    -0.034,
+    -0.0121
+   ],
+   "aabb_max": [
+    0.046,
+    0.0682,
+    0.0085
+   ],
+   "materials": [
+    "ginger",
+    "cookie",
+    "red",
+    "leafgreen",
+    "icing"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 2,
+   "stages": [
+    "gingerbread_man.glb",
+    "gingerbread_man_bite1.glb",
+    "gingerbread_man_bite2.glb"
+   ]
+  },
+  "pie_slice": {
+   "file": "pie_slice.glb",
+   "kind": "food",
+   "size": [
+    0.126,
+    0.084,
+    0.154
+   ],
+   "grip": "Pinch the rolled crust at the back (+Z); slice lies flat, tip points -Z and is bitten first",
+   "hold_hint": "one_hand_up",
+   "tris": 668,
+   "aabb_min": [
+    -0.0628,
+    -0.03,
+    -0.15
+   ],
+   "aabb_max": [
+    0.0628,
+    0.054,
+    0.0045
+   ],
+   "materials": [
+    "crust",
+    "pumpkin",
+    "cream",
+    "darkbrown"
+   ],
+   "bite_dir": [
+    0,
+    0,
+    -1
+   ],
+   "stage": 0,
+   "stages": [
+    "pie_slice.glb",
+    "pie_slice_bite1.glb",
+    "pie_slice_bite2.glb"
+   ]
+  },
+  "pie_slice_bite1": {
+   "file": "pie_slice_bite1.glb",
+   "kind": "food",
+   "size": [
+    0.126,
+    0.084,
+    0.121
+   ],
+   "grip": "Pinch the rolled crust at the back (+Z); slice lies flat, tip points -Z and is bitten first",
+   "hold_hint": "one_hand_up",
+   "tris": 712,
+   "aabb_min": [
+    -0.0628,
+    -0.03,
+    -0.1163
+   ],
+   "aabb_max": [
+    0.0628,
+    0.054,
+    0.0045
+   ],
+   "materials": [
+    "crust",
+    "crumb",
+    "pumpkin",
+    "cream",
+    "darkbrown"
+   ],
+   "bite_dir": [
+    0,
+    0,
+    -1
+   ],
+   "stage": 1,
+   "stages": [
+    "pie_slice.glb",
+    "pie_slice_bite1.glb",
+    "pie_slice_bite2.glb"
+   ]
+  },
+  "pie_slice_bite2": {
+   "file": "pie_slice_bite2.glb",
+   "kind": "food",
+   "size": [
+    0.126,
+    0.071,
+    0.065
+   ],
+   "grip": "Pinch the rolled crust at the back (+Z); slice lies flat, tip points -Z and is bitten first",
+   "hold_hint": "one_hand_up",
+   "tris": 624,
+   "aabb_min": [
+    -0.0628,
+    -0.03,
+    -0.0601
+   ],
+   "aabb_max": [
+    0.0628,
+    0.0412,
+    0.0045
+   ],
+   "materials": [
+    "crust",
+    "crumb",
+    "pumpkin",
+    "cream"
+   ],
+   "bite_dir": [
+    0,
+    0,
+    -1
+   ],
+   "stage": 2,
+   "stages": [
+    "pie_slice.glb",
+    "pie_slice_bite1.glb",
+    "pie_slice_bite2.glb"
+   ]
+  },
+  "sandwich": {
+   "file": "sandwich.glb",
+   "kind": "food",
+   "size": [
+    0.133,
+    0.11,
+    0.054
+   ],
+   "grip": "Pinch the bottom crust edge (origin); triangle stands upright, bitten from the top corner",
+   "hold_hint": "one_hand_up",
+   "tris": 580,
+   "aabb_min": [
+    -0.0667,
+    -0.009,
+    -0.027
+   ],
+   "aabb_max": [
+    0.0667,
+    0.1011,
+    0.027
+   ],
+   "materials": [
+    "crumb",
+    "crust",
+    "lettuce",
+    "ham",
+    "cheese"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 0,
+   "stages": [
+    "sandwich.glb",
+    "sandwich_bite1.glb",
+    "sandwich_bite2.glb"
+   ]
+  },
+  "sandwich_bite1": {
+   "file": "sandwich_bite1.glb",
+   "kind": "food",
+   "size": [
+    0.133,
+    0.091,
+    0.054
+   ],
+   "grip": "Pinch the bottom crust edge (origin); triangle stands upright, bitten from the top corner",
+   "hold_hint": "one_hand_up",
+   "tris": 620,
+   "aabb_min": [
+    -0.0667,
+    -0.009,
+    -0.027
+   ],
+   "aabb_max": [
+    0.0667,
+    0.0818,
+    0.027
+   ],
+   "materials": [
+    "crumb",
+    "crust",
+    "lettuce",
+    "ham",
+    "cheese"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 1,
+   "stages": [
+    "sandwich.glb",
+    "sandwich_bite1.glb",
+    "sandwich_bite2.glb"
+   ]
+  },
+  "sandwich_bite2": {
+   "file": "sandwich_bite2.glb",
+   "kind": "food",
+   "size": [
+    0.133,
+    0.056,
+    0.054
+   ],
+   "grip": "Pinch the bottom crust edge (origin); triangle stands upright, bitten from the top corner",
+   "hold_hint": "one_hand_up",
+   "tris": 736,
+   "aabb_min": [
+    -0.0667,
+    -0.009,
+    -0.027
+   ],
+   "aabb_max": [
+    0.0667,
+    0.0471,
+    0.027
+   ],
+   "materials": [
+    "crumb",
+    "crust",
+    "lettuce",
+    "ham",
+    "cheese"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 2,
+   "stages": [
+    "sandwich.glb",
+    "sandwich_bite1.glb",
+    "sandwich_bite2.glb"
+   ]
+  },
+  "soup_bowl": {
+   "file": "soup_bowl.glb",
+   "kind": "food",
+   "size": [
+    0.168,
+    0.104,
+    0.179
+   ],
+   "grip": "Palm under the bowl foot (origin = bottom centre); spoon handle sticks out toward +X/+Z",
+   "hold_hint": "one_hand_up",
+   "tris": 1184,
+   "aabb_min": [
+    -0.084,
+    0.0,
+    -0.0824
+   ],
+   "aabb_max": [
+    0.084,
+    0.1045,
+    0.0965
+   ],
+   "materials": [
+    "bowl",
+    "white",
+    "soup",
+    "carrot",
+    "leafgreen",
+    "metal"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 0,
+   "stages": [
+    "soup_bowl.glb",
+    "soup_bowl_bite1.glb",
+    "soup_bowl_bite2.glb"
+   ]
+  },
+  "soup_bowl_bite1": {
+   "file": "soup_bowl_bite1.glb",
+   "kind": "food",
+   "size": [
+    0.168,
+    0.104,
+    0.179
+   ],
+   "grip": "Palm under the bowl foot (origin = bottom centre); spoon handle sticks out toward +X/+Z",
+   "hold_hint": "one_hand_up",
+   "tris": 1048,
+   "aabb_min": [
+    -0.084,
+    0.0,
+    -0.0824
+   ],
+   "aabb_max": [
+    0.084,
+    0.1045,
+    0.0965
+   ],
+   "materials": [
+    "bowl",
+    "white",
+    "soup",
+    "carrot",
+    "leafgreen",
+    "metal"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 1,
+   "stages": [
+    "soup_bowl.glb",
+    "soup_bowl_bite1.glb",
+    "soup_bowl_bite2.glb"
+   ]
+  },
+  "soup_bowl_bite2": {
+   "file": "soup_bowl_bite2.glb",
+   "kind": "food",
+   "size": [
+    0.168,
+    0.104,
+    0.179
+   ],
+   "grip": "Palm under the bowl foot (origin = bottom centre); spoon handle sticks out toward +X/+Z",
+   "hold_hint": "one_hand_up",
+   "tris": 956,
+   "aabb_min": [
+    -0.084,
+    0.0,
+    -0.0824
+   ],
+   "aabb_max": [
+    0.084,
+    0.1045,
+    0.0965
+   ],
+   "materials": [
+    "bowl",
+    "white",
+    "soup",
+    "carrot",
+    "leafgreen",
+    "metal"
+   ],
+   "bite_dir": [
+    0,
+    1,
+    0
+   ],
+   "stage": 2,
+   "stages": [
+    "soup_bowl.glb",
+    "soup_bowl_bite1.glb",
+    "soup_bowl_bite2.glb"
+   ]
+  },
+  "fish_golden": {
+   "file": "fish_golden.glb",
+   "kind": "fish",
+   "size": [
+    0.222,
+    0.292,
+    0.097
+   ],
+   "grip": "Fist round the tail base (origin); round carp points up +Y, bell on the dorsal fin",
+   "hold_hint": "one_hand_up",
+   "tris": 1176,
+   "aabb_min": [
+    -0.0785,
+    -0.0671,
+    -0.0483
+   ],
+   "aabb_max": [
+    0.144,
+    0.2246,
+    0.0483
+   ],
+   "materials": [
+    "goldfish",
+    "goldfin",
+    "goldbelly",
+    "pupil",
+    "lips",
+    "shine",
+    "bell",
+    "dark",
+    "red"
+   ],
+   "bite_dir": null
+  },
+  "fish_minnow": {
+   "file": "fish_minnow.glb",
+   "kind": "fish",
+   "size": [
+    0.082,
+    0.187,
+    0.048
+   ],
+   "grip": "Pinch the tail base (origin); fish hangs/points up +Y",
+   "hold_hint": "one_hand_up",
+   "tris": 984,
+   "aabb_min": [
+    -0.0291,
+    -0.036,
+    -0.0242
+   ],
+   "aabb_max": [
+    0.0525,
+    0.1512,
+    0.0242
+   ],
+   "materials": [
+    "minnow",
+    "minnowback",
+    "silver",
+    "fin",
+    "pupil",
+    "lips"
+   ],
+   "bite_dir": null
+  },
+  "fish_perch": {
+   "file": "fish_perch.glb",
+   "kind": "fish",
+   "size": [
+    0.13,
+    0.288,
+    0.072
+   ],
+   "grip": "Pinch the tail base (origin); fish points up +Y",
+   "hold_hint": "one_hand_up",
+   "tris": 1032,
+   "aabb_min": [
+    -0.0446,
+    -0.0552,
+    -0.0362
+   ],
+   "aabb_max": [
+    0.0858,
+    0.2325,
+    0.0362
+   ],
+   "materials": [
+    "perch",
+    "perchback",
+    "troutbelly",
+    "perchstripe",
+    "goldfin",
+    "pupil",
+    "lips"
+   ],
+   "bite_dir": null
+  },
+  "fish_pike": {
+   "file": "fish_pike.glb",
+   "kind": "fish",
+   "size": [
+    0.164,
+    0.593,
+    0.118
+   ],
+   "grip": "Fist round the tail base (origin); long fish points up +Y (0.6 m: show off with 2 hands)",
+   "hold_hint": "two_hands",
+   "tris": 1232,
+   "aabb_min": [
+    -0.0727,
+    -0.0925,
+    -0.0588
+   ],
+   "aabb_max": [
+    0.0908,
+    0.5007,
+    0.0588
+   ],
+   "materials": [
+    "pike",
+    "pikeback",
+    "troutbelly",
+    "pupil",
+    "pikespot",
+    "mouth",
+    "teeth"
+   ],
+   "bite_dir": null
+  },
+  "fish_rainbow": {
+   "file": "fish_rainbow.glb",
+   "kind": "fish",
+   "size": [
+    0.163,
+    0.424,
+    0.095
+   ],
+   "grip": "Fist round the tail base (origin); fish points up +Y",
+   "hold_hint": "one_hand_up",
+   "tris": 1060,
+   "aabb_min": [
+    -0.0659,
+    -0.0816,
+    -0.0476
+   ],
+   "aabb_max": [
+    0.0971,
+    0.3422,
+    0.0476
+   ],
+   "materials": [
+    "rainbow",
+    "rainbowback",
+    "silver",
+    "stripe",
+    "fin",
+    "pupil",
+    "lips",
+    "dark"
+   ],
+   "bite_dir": null
+  },
+  "fish_trout": {
+   "file": "fish_trout.glb",
+   "kind": "fish",
+   "size": [
+    0.154,
+    0.399,
+    0.091
+   ],
+   "grip": "Fist round the tail base (origin); fish points up +Y",
+   "hold_hint": "one_hand_up",
+   "tris": 1136,
+   "aabb_min": [
+    -0.0621,
+    -0.0768,
+    -0.0453
+   ],
+   "aabb_max": [
+    0.0918,
+    0.3221,
+    0.0453
+   ],
+   "materials": [
+    "trout",
+    "troutback",
+    "troutbelly",
+    "tan",
+    "pupil",
+    "lips",
+    "darkbrown",
+    "red"
+   ],
+   "bite_dir": null
+  },
+  "junk_boot": {
+   "file": "junk_boot.glb",
+   "kind": "fish",
+   "size": [
+    0.261,
+    0.33,
+    0.152
+   ],
+   "grip": "Fist round the fleece cuff (origin); boot is upside down, sole up +Y, toe toward +X",
+   "hold_hint": "one_hand_up",
+   "tris": 1406,
+   "aabb_min": [
+    -0.0815,
+    -0.0692,
+    -0.076
+   ],
+   "aabb_max": [
+    0.1798,
+    0.2605,
+    0.076
+   ],
+   "materials": [
+    "sole",
+    "boot",
+    "fleece",
+    "dark",
+    "tan",
+    "seaweed",
+    "water"
+   ],
+   "junk": true
+  },
+  "junk_mitten": {
+   "file": "junk_mitten.glb",
+   "kind": "fish",
+   "size": [
+    0.18,
+    0.194,
+    0.065
+   ],
+   "grip": "Pinch the ribbed cuff (origin); soggy mitten flops up +Y",
+   "hold_hint": "one_hand_up",
+   "tris": 934,
+   "aabb_min": [
+    -0.0851,
+    -0.02,
+    -0.0378
+   ],
+   "aabb_max": [
+    0.095,
+    0.1744,
+    0.0267
+   ],
+   "materials": [
+    "fleece",
+    "mitten",
+    "white",
+    "seaweed",
+    "water"
+   ],
+   "junk": true
+  },
+  "am_flare": {
+   "file": "am_flare.glb",
+   "kind": "ammo",
+   "size": [
+    0.104,
+    0.092,
+    0.119
+   ],
+   "grip": "Box on its foot (origin); the rounds lie in front, Godot -Z",
+   "hold_hint": "two_hand_box",
+   "tris": 832,
+   "aabb_min": [
+    -0.052,
+    0.0,
+    -0.037
+   ],
+   "aabb_max": [
+    0.052,
+    0.092,
+    0.082
+   ],
+   "materials": [
+    "flarebox",
+    "shellred",
+    "brass",
+    "flare",
+    "label"
+   ]
+  },
+  "am_pistol": {
+   "file": "am_pistol.glb",
+   "kind": "ammo",
+   "size": [
+    0.114,
+    0.05,
+    0.1
+   ],
+   "grip": "Box on its foot (origin); the rounds lie in front, Godot -Z",
+   "hold_hint": "two_hand_box",
+   "tris": 748,
+   "aabb_min": [
+    -0.057,
+    0.0,
+    -0.0395
+   ],
+   "aabb_max": [
+    0.057,
+    0.05,
+    0.0605
+   ],
+   "materials": [
+    "ammogreen",
+    "label",
+    "brass",
+    "copper"
+   ]
+  },
+  "am_rifle": {
+   "file": "am_rifle.glb",
+   "kind": "ammo",
+   "size": [
+    0.154,
+    0.1,
+    0.086
+   ],
+   "grip": "Box on its foot (origin); the rounds lie in front, Godot -Z",
+   "hold_hint": "two_hand_box",
+   "tris": 748,
+   "aabb_min": [
+    -0.077,
+    0.0,
+    -0.032
+   ],
+   "aabb_max": [
+    0.077,
+    0.1,
+    0.0545
+   ],
+   "materials": [
+    "ammotan",
+    "shellred",
+    "brass",
+    "copper"
+   ]
+  },
+  "am_rocket": {
+   "file": "am_rocket.glb",
+   "kind": "ammo",
+   "size": [
+    0.124,
+    0.117,
+    0.115
+   ],
+   "grip": "Box on its foot (origin); the rounds lie in front, Godot -Z",
+   "hold_hint": "two_hand_box",
+   "tris": 668,
+   "aabb_min": [
+    -0.062,
+    0.0,
+    -0.042
+   ],
+   "aabb_max": [
+    0.062,
+    0.117,
+    0.0735
+   ],
+   "materials": [
+    "rocketbox",
+    "starburst",
+    "rocket",
+    "stick"
+   ]
+  },
+  "am_shell": {
+   "file": "am_shell.glb",
+   "kind": "ammo",
+   "size": [
+    0.124,
+    0.075,
+    0.107
+   ],
+   "grip": "Box on its foot (origin); the rounds lie in front, Godot -Z",
+   "hold_hint": "two_hand_box",
+   "tris": 948,
+   "aabb_min": [
+    -0.062,
+    0.0,
+    -0.037
+   ],
+   "aabb_max": [
+    0.062,
+    0.075,
+    0.0705
+   ],
+   "materials": [
+    "shellbox",
+    "label",
+    "brass",
+    "shellred"
+   ]
+  },
+  "am_spud": {
+   "file": "am_spud.glb",
+   "kind": "ammo",
+   "size": [
+    0.168,
+    0.09,
+    0.118
+   ],
+   "grip": "Box on its foot (origin); the rounds lie in front, Godot -Z",
+   "hold_hint": "two_hand_box",
+   "tris": 1372,
+   "aabb_min": [
+    -0.084,
+    0.0,
+    -0.059
+   ],
+   "aabb_max": [
+    0.084,
+    0.09,
+    0.059
+   ],
+   "materials": [
+    "crate",
+    "darkwood",
+    "potato"
+   ]
+  }
+ }
+}

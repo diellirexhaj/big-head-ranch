@@ -1,0 +1,302 @@
+{
+  "_about": "Big Head Ranch character sockets (v2 parts). Godot axes (Y up). Character faces +Z, its LEFT is +X. Body positions are in character space (feet at y=0). *_in_head = offset from the neck joint (= head node origin). Limb offsets are child joint relative to parent joint in rest pose.",
+  "version": 2,
+  "pelvis": [
+    0.0,
+    0.52,
+    0.0
+  ],
+  "neck": [
+    0.0,
+    0.9,
+    0.0
+  ],
+  "shoulder_l": [
+    0.18,
+    0.835,
+    0.0
+  ],
+  "shoulder_r": [
+    -0.18,
+    0.835,
+    0.0
+  ],
+  "hip_l": [
+    0.078,
+    0.52,
+    0.0
+  ],
+  "hip_r": [
+    -0.078,
+    0.52,
+    0.0
+  ],
+  "elbow_offset": [
+    0.0,
+    -0.19,
+    0.0
+  ],
+  "wrist_offset": [
+    0.0,
+    -0.175,
+    0.0
+  ],
+  "knee_offset": [
+    0.0,
+    -0.21,
+    0.0
+  ],
+  "ankle_offset": [
+    0.0,
+    -0.2,
+    0.0
+  ],
+  "elbow_l": [
+    0.18,
+    0.645,
+    0.0
+  ],
+  "wrist_l": [
+    0.18,
+    0.47,
+    0.0
+  ],
+  "knee_l": [
+    0.078,
+    0.31,
+    0.0
+  ],
+  "ankle_l": [
+    0.078,
+    0.11,
+    0.0
+  ],
+  "head_center_in_head": [
+    0.0,
+    0.285,
+    0.0
+  ],
+  "head_radius": 0.29,
+  "head_radii_xyz": [
+    0.3050000071525574,
+    0.28200000524520874,
+    0.2720000147819519
+  ],
+  "eye_l_in_head": [
+    0.0967,
+    0.267,
+    0.2354
+  ],
+  "eye_r_in_head": [
+    -0.0967,
+    0.267,
+    0.2354
+  ],
+  "brow_l_in_head": [
+    0.1084,
+    0.3947,
+    0.2406
+  ],
+  "brow_r_in_head": [
+    -0.1084,
+    0.3947,
+    0.2406
+  ],
+  "blush_l_in_head": [
+    0.172,
+    0.177,
+    0.217
+  ],
+  "blush_r_in_head": [
+    -0.172,
+    0.177,
+    0.217
+  ],
+  "mouth_in_head": [
+    0.0,
+    0.133,
+    0.2333
+  ],
+  "pompom_in_head": [
+    0.3204,
+    0.4601,
+    -0.1275
+  ],
+  "eye_radius": 0.087,
+  "eye_visible_half_height": 0.0782,
+  "eye_yaw_deg_baked": 15.9,
+  "mirroring": "eye.glb, brow.glb and blush.glb are the character's LEFT (+X) side with their outward yaw baked in. Right side = same mesh at the *_r position with scale.x = -1. Blink = scale eye on its local Y.",
+  "attach": {
+    "pelvis (torso space)": [
+      "torso_tee_overalls",
+      "torso_b_tee_overalls",
+      "torso_sweater",
+      "scarf"
+    ],
+    "neck (head space, identity transform)": [
+      "head",
+      "hair_*",
+      "hat_*",
+      "mustache_*",
+      "beard_full",
+      "glasses"
+    ],
+    "own pivot in head space": {
+      "eye": "eye_l/r_in_head",
+      "brow": "brow_l/r_in_head",
+      "blush": "blush_l/r_in_head",
+      "mouth_*": "mouth_in_head",
+      "hat_santa_pompom": "pompom_in_head"
+    },
+    "shoulder_l/r": "upper_arm",
+    "elbow (shoulder + elbow_offset)": "lower_arm",
+    "wrist (elbow + wrist_offset)": "hand",
+    "hip_l/r": "upper_leg",
+    "knee (hip + knee_offset)": "lower_leg",
+    "ankle (knee + ankle_offset)": "shoe"
+  },
+  "collision_hints": {
+    "_note": "Suggested ragdoll shapes, local to each part's origin (Godot axes). Capsule height = total incl. caps.",
+    "torso": {
+      "shape": "capsule",
+      "radius": 0.15,
+      "height": 0.43,
+      "center": [
+        0,
+        0.15,
+        0
+      ]
+    },
+    "head": {
+      "shape": "sphere",
+      "radius": 0.29,
+      "center": [
+        0.0,
+        0.285,
+        0.0
+      ]
+    },
+    "upper_arm": {
+      "shape": "capsule",
+      "radius": 0.04,
+      "height": 0.27,
+      "center": [
+        0,
+        -0.095,
+        0
+      ]
+    },
+    "lower_arm": {
+      "shape": "capsule",
+      "radius": 0.03,
+      "height": 0.25,
+      "center": [
+        0,
+        -0.095,
+        0
+      ]
+    },
+    "hand": {
+      "shape": "sphere",
+      "radius": 0.045,
+      "center": [
+        0,
+        -0.045,
+        0.006
+      ]
+    },
+    "upper_leg": {
+      "shape": "capsule",
+      "radius": 0.046,
+      "height": 0.3,
+      "center": [
+        0,
+        -0.105,
+        0
+      ]
+    },
+    "lower_leg": {
+      "shape": "capsule",
+      "radius": 0.044,
+      "height": 0.29,
+      "center": [
+        0,
+        -0.1,
+        0
+      ]
+    },
+    "shoe": {
+      "shape": "box",
+      "size": [
+        0.14,
+        0.11,
+        0.26
+      ],
+      "center": [
+        0,
+        -0.055,
+        0.05
+      ]
+    }
+  },
+  "idle_pose_tip": "Arms hang from the shoulders; keep the idle outward shoulder roll (~0.12 rad about the forward axis) so the noodle arms clear the belly. Elbows bend forward (rotation.x < 0).",
+  "material_default_colors_srgb": {
+    "skin": "#F6C9A2",
+    "hair": "#5A3A22",
+    "shirt": "#C0392B",
+    "pants": "#3D6FB6",
+    "shoes": "#ECF0F1",
+    "hat": "#C0392B",
+    "accent": "#F3E6C8",
+    "accent2": "#C0392B",
+    "white": "#FBFBF8",
+    "dark": "#2A2730",
+    "pupil": "#1D1A26",
+    "glass": "#BFE6F5",
+    "red": "#D23A35",
+    "iris": "#3C6FB8",
+    "shine": "#FFFFFF",
+    "blush": "#F4978E",
+    "tongue": "#E8707E"
+  },
+  "triangles": {
+    "beard_full": 1184,
+    "blush": 84,
+    "brow": 112,
+    "eye": 780,
+    "glasses": 1116,
+    "hair_bun": 1456,
+    "hair_curly": 3360,
+    "hair_long": 2904,
+    "hair_mohawk": 1624,
+    "hair_ponytail": 1656,
+    "hair_short": 960,
+    "hair_spiky": 1908,
+    "hand": 316,
+    "hat_antlers": 1120,
+    "hat_beanie": 2048,
+    "hat_cap": 1500,
+    "hat_cowboy": 1820,
+    "hat_elf": 2260,
+    "hat_santa": 1592,
+    "hat_santa_pompom": 288,
+    "head": 1320,
+    "lower_arm": 140,
+    "lower_leg": 392,
+    "mouth_flat": 84,
+    "mouth_grin": 376,
+    "mouth_open": 232,
+    "mouth_smile": 132,
+    "mustache_classic": 360,
+    "mustache_handlebar": 528,
+    "scarf": 968,
+    "shoe": 724,
+    "torso_b_tee_overalls": 2644,
+    "torso_sweater": 3812,
+    "torso_tee_overalls": 2644,
+    "upper_arm": 524,
+    "upper_leg": 168
+  },
+  "triangles_default_character_total": 13984,
+  "triangles_head_assembly_default": 6812
+}

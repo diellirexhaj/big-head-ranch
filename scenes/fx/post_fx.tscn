@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/fx/post_fx.gd" id="1_postfx"]
+[ext_resource type="Shader" path="res://shaders/watercolor/watercolor_post.gdshader" id="2_wcpost"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_post"]
+size = Vector2(2, 2)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_post"]
+resource_local_to_scene = true
+render_priority = -128
+shader = ExtResource("2_wcpost")
+
+[node name="PostFX" type="MeshInstance3D"]
+layers = 524288
+cast_shadow = 0
+extra_cull_margin = 16384.0
+ignore_occlusion_culling = true
+gi_mode = 0
+mesh = SubResource("QuadMesh_post")
+material_override = SubResource("ShaderMaterial_post")
+script = ExtResource("1_postfx")

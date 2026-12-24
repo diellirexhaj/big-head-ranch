@@ -1,0 +1,126 @@
+BIG HEAD RANCH - the full version
+=================================
+A cozy winter ranch game for you and up to 9 friends. Grandpa Barnaby "Big Head"
+Thistle has been gone all winter and left you his run-down ranch. Fix it up,
+raise animals, and follow his trail across Evergreen Valley.
+
+--- STARTING ------------------------------------------------------------------
+- Unzip the whole folder (keep the files together). Start Steam and log in.
+- Double-click BigHeadRanch.exe. A blue "Windows protected your PC" box?
+  Click "More info" -> "Run anyway" (the game is not signed).
+- Steam shows you as "playing Spacewar". That is Steam's free test slot. Normal.
+- Type your name on the title page. "Character" dresses up your rancher.
+- HOST (one person): "Host a game" -> "Host with Steam friends". Tick "Start a
+  brand-new ranch" for a fresh start (it replaces the ranch saved on your PC).
+  In the game press Esc: your friends join with the 6-letter code shown there.
+- FRIENDS: "Join a friend", type the code, click "Join". Or click "Find games"
+  and pick the host's game. Joining while the game runs is fine.
+- Everyone needs the SAME zip. An older copy says "Different game version".
+  (A ranch from the first playtest is kept on disk; the new map starts fresh.)
+
+--- YOUR FIRST EVENING --------------------------------------------------------
+Day 1 starts at 7:00. One game hour is one real minute, so dark comes about 14
+minutes in. The line at the top left always says what to do next, a gold arrow
+shows the way, and H shows "What now?". Nothing has a timer that punishes you.
+ 1. Read Grandpa's letter, then walk up to the cabin.
+ 2. E at the shelf: Grandpa's coffee tin ($350). E at the toolbox by the stove:
+    hammer, axe and knife (hold Q to pick one), two buckets, four bedrolls.
+ 3. Patch the roof: pull old planks from the barn rubble (E), carry them to the
+    roof outline (E) and hammer (E). Then mend the door and light the stove.
+ 4. Catch Grandpa's hens, Pepper and Biscuit, and close the 3 gaps in the coop
+    fence. Feed sack from the shed, water in a bucket from the well.
+ 5. Pour the fuel can (in the shed) into Grandpa's pickup.
+ 6. Drive to Old Town: a sack of feed at Holly's General & Seed, 4 hens at
+    Bramble Livestock Market (at the corner of your drive), and say hello to
+    Chef Juniper at Jingle Diner - she buys eggs.
+ 7. Home before dark: let the hens out at the coop, then go to bed. The cabin
+    has 3 beds (Grandpa's and two you can move) and there are the bedrolls.
+    When everyone sleeps, the night is skipped and the ranch saves.
+With friends, the top-left checklist splits up: everybody takes a line.
+
+--- CONTROLS ------------------------------------------------------------------
+ON FOOT
+  W A S D  walk         Mouse  look           Shift  run          Space  jump
+  E        use, talk, pick up, open, go inside, get in
+           HOLD E: keep chopping, sawing, knife work
+  Q        HOLD: the wheel (tools, weapons, food, seeds, carry & place,
+           actions) - point at a slice, let go.   TAP: the last thing you held
+  X        set down what you carry
+  Right mouse (hold, while carrying): choose the spot. R turns it,
+           left mouse puts it there, let go of right mouse to cancel.
+  G        wave (Button the dog comes) - with something in your hands: give it
+           to a friend.   HOLD G on a friend: trade
+  Z        into your backpack        1 - 6  take a pocket out
+  Left mouse   snowball / eat a bite  Right mouse  shove
+  R        punch (if the host allows) F  flop over    B  dance    K  cheer
+  V        first or third person      T  build menu (on your ranch land)
+  Gun (wheel, Weapons): hold Right mouse aim, Left mouse fire, R reload
+IN A CAR
+  W / S  gas, brake, reverse    A / D  steer     Space  handbrake (drift!)
+  W + S  burnout (let go of S)  R  flip back over  H  horn   L  lights
+  V      view from the seat (the mouse looks around the cabin)   E  get out
+  Trailer: back the tow ball up to the trailer and press E to hitch.
+IN A PLANE
+  W / S  throttle up / down     A / D  bank and turn (steer on the ground)
+  Space  nose up (lift off)     Shift  nose down    V  cockpit view
+  R      put a tipped plane back on its wheels      E  get out (on the ground)
+SCREENS
+  J  journal: story, chores, orders, notes, how-to, prices    H  what now?
+  M  map      I  backpack and ranch storage      N  Ranch Radio
+  Tab (hold) who is here   Enter  text chat   C (hold) talk to people near you
+  Esc  pause menu (the code for friends)      F1  help
+THE MAP (M)
+  Drag to move, mouse wheel or + / - to zoom, click a place for its card.
+  Right-click drops a pin and a route on the roads (friends see your pins);
+  right-click your pin to remove it. 1 - 0 filters, / search, Home = you.
+
+--- MONEY AND ITEMS -----------------------------------------------------------
+- The money is the ranch's: one wallet everyone shares. You arrive with $250
+  and Grandpa's old $10,000 debt (no interest, no deadline - pay it off at
+  the bank whenever you like).
+- Everything is a real thing: planks, logs, feed, buckets, crates, hens, meat,
+  furniture. Carry it, put it anywhere, pile it up, or load it on a pickup or
+  trailer (E at the back). Heavy things go faster with a friend.
+- Small things go in your OWN backpack. The ranch storage is shared.
+- Selling: the journal's Prices page says which shop pays full price. Park at
+  that shop's buying door and press E - the whole load sells at once.
+- The order board at the post office has jobs that pay extra.
+- Animals never die. Without feed or water they just stop giving.
+
+--- PLACES WORTH VISITING -----------------------------------------------------
+Old Town ........... Main Street: diner, post office, bank, shops, FreshMart
+Hearth & Home ...... furniture and beds to carry home and place anywhere
+The Honest Cut ..... the butcher: buys your meat and hides
+Livestock Market ... hens first; pigs, goats, sheep, cows and a stock trailer
+                     to rent once the barn stands again
+Sleighway Motors ... test drive any car for free, sell yours on the "We buy" pad
+Snowglove Gym ...... box a friend: 3 rounds, friends bet $10 on a corner
+Glimmerfrost Lake .. The Big Freeze ice rink, cocoa cabins, ice-fishing huts
+Whitetail Meadows .. gentle hunting: deer and hares, no wolves
+Bear Woods ......... a bear, a campground and Bramble's Range (target shooting)
+Northwind Airfield . Juno's flying lesson; hire or buy a plane
+Hollowbrook ........ the empty town behind a chained gate (the story opens it)
+Snowcrown Castle ... on the mountain; The Hollow Note cave bar on the way up
+Also: Frostbite Raceway, Pixel Sleigh Arcade, The Lucky Reindeer casino (pretend
+money only), Snow Globe Picture House (your own films), Sled Hill.
+Wolves live only on Wolf Ridge, wild dogs only in Hollowbrook; paw signs mark
+the edge. They only knock you over. A vehicle or the air horn keeps them off.
+
+--- PLAYING WITH FRIENDS ------------------------------------------------------
+- The host's PC runs and saves the ranch: the host stays in while others play.
+- Shared: the wallet, the ranch storage, animals, buildings, vehicles and the
+  story. Your own: your backpack and your outfit.
+- Trade: both hold G on each other, put things on the paper, "Shake on it".
+- Late joiners get a "story so far" card; their arrow shows the next step.
+- The host can switch "Friendly knock-overs" in the pause menu.
+- No Steam? Host: "Host without Steam". Friends: "Join by IP" with the address
+  from the host's pause menu (over the internet: forward UDP port 24565).
+
+--- TIPS ----------------------------------------------------------------------
+- Lost? Press H, or follow the gold arrow. Stuck in a wall? Esc ->
+  "I'm stuck - take me back to the ranch".
+- Slow PC? Esc -> Settings -> Graphics "Low".
+- Saves (host only): %APPDATA%\Godot\app_userdata\Big Head Ranch\saves
+- Something broke? Send the log (paste the path into the Explorer address bar):
+  %APPDATA%\Godot\app_userdata\Big Head Ranch\logs\godot.log
+Have a cozy winter, and say hi to Grandpa for us.

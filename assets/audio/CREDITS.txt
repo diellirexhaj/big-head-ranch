@@ -1,0 +1,283 @@
+BIG HEAD RANCH - AUDIO CREDITS
+==============================
+Downloaded and checked 2026-11-09. Every license below was read on the official source page.
+No AI-generated audio, and no NC, ND or SA licenses.
+Raw downloads are in assets/_downloads/audio/ (incompetech/, oga/, commons/).
+Kenney sounds (assets/audio/kenney/) are CC0 and listed in docs/ASSETS.md.
+
+>>> CREDIT REQUIRED (CC BY): every "ATTRIBUTION LINE" below marked REQUIRED must appear
+>>> in the game's credits screen (and the Steam page / readme if possible).
+
+----------------------------------------------------------------------
+SHORT CREDITS-SCREEN BLOCK (covers everything that needs credit)
+----------------------------------------------------------------------
+Music by Kevin MacLeod (incompetech.com):
+"Jingle Bells", "Deck the Halls B", "We Wish you a Merry Christmas",
+"Nouvelle Noel", "Adeste Fideles Waltz", "Silent Night"
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+"Chicken Sound Effect" by IMadeIt (opengameart.org/content/chicken-sound-effect), CC BY 3.0
+"Pig SFX Pack" by Vladislav Krotov "Vinrax" (opengameart.org/users/vinrax), CC BY 3.0
+http://creativecommons.org/licenses/by/3.0/
+
+(Optional thanks, CC0: Technopeasant, domasx2, GGBotNet, looneybits, rubberduck,
+Fupi, Spring Spring, The Midnite Wolf, 15HPanska_Ruttner_Jan.)
+
+======================================================================
+MUSIC  (assets/audio/music/)
+======================================================================
+All six are by Kevin MacLeod, CC BY 4.0. The track page shows the attribution code.
+Files were downloaded unchanged from the incompetech MP3 link (only renamed).
+
+FILE:    jingle_bells.mp3   (2:22, upbeat: piano, flute, clarinet, horn)
+TITLE:   Jingle Bells  (ISRC USUAN1100889)
+AUTHOR:  Kevin MacLeod
+SOURCE:  https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100889
+FILE URL: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jingle%20Bells.mp3
+LICENSE: CC BY 4.0
+ATTRIBUTION LINE (REQUIRED):
+"Jingle Bells" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+FILE:    deck_the_halls.mp3   (4:25, peppy sing-along: piano, clarinet, guitar, flute, drums, tuba)
+TITLE:   Deck the Halls B  (ISRC USUAN1100368)
+AUTHOR:  Kevin MacLeod
+SOURCE:  https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100368
+FILE URL: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deck%20the%20Halls%20B.mp3
+LICENSE: CC BY 4.0
+ATTRIBUTION LINE (REQUIRED):
+"Deck the Halls B" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+FILE:    we_wish_you_a_merry_christmas.mp3   (2:18, bright, starts slow and builds)
+TITLE:   We Wish you a Merry Christmas  (ISRC USUAN1100369)
+AUTHOR:  Kevin MacLeod
+SOURCE:  https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100369
+FILE URL: https://incompetech.com/music/royalty-free/mp3-royaltyfree/We%20Wish%20You.mp3
+LICENSE: CC BY 4.0
+ATTRIBUTION LINE (REQUIRED):
+"We Wish you a Merry Christmas" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+FILE:    nouvelle_noel.mp3   (3:11, relaxed and bouncy: guitar, bass, drums, bells, piano, vibraphone)
+TITLE:   Nouvelle Noel  (ISRC USUAN1700072)
+AUTHOR:  Kevin MacLeod
+SOURCE:  https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700072
+FILE URL: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nouvelle%20Noel.mp3
+LICENSE: CC BY 4.0
+ATTRIBUTION LINE (REQUIRED):
+"Nouvelle Noel" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+FILE:    adeste_fideles_waltz.mp3   (2:20, cozy: music box, cello, trumpet)
+TITLE:   Adeste Fideles Waltz  (ISRC USUAN2100021)
+AUTHOR:  Kevin MacLeod
+SOURCE:  https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100021
+FILE URL: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Adeste%20Fideles%20Waltz.mp3
+LICENSE: CC BY 4.0
+ATTRIBUTION LINE (REQUIRED):
+"Adeste Fideles Waltz" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+FILE:    silent_night.mp3   (2:11, calm solo piano; meant for night time)
+TITLE:   Silent Night  (ISRC USUAN1100075)
+AUTHOR:  Kevin MacLeod
+SOURCE:  https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100075
+FILE URL: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Silent%20Night.mp3
+LICENSE: CC BY 4.0
+ATTRIBUTION LINE (REQUIRED):
+"Silent Night" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+======================================================================
+SOUND EFFECTS  (assets/audio/sfx/)
+======================================================================
+
+--- Farm animals ---
+
+FILE:    chicken_cluck.mp3   (3.2 s, several clucks)
+TITLE:   Chicken Sound Effect  (file "Chicken Sound Effect.mp3" from chicken_sound_effect.zip)
+AUTHOR:  IMadeIt
+SOURCE:  https://opengameart.org/content/chicken-sound-effect
+LICENSE: CC BY 3.0  (the zip includes a CC BY 3.0 License.txt)
+CHANGES: none (renamed only)
+ATTRIBUTION LINE (REQUIRED):
+"Chicken Sound Effect" by IMadeIt (https://opengameart.org/content/chicken-sound-effect), licensed CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/)
+
+FILE:    pig_oink_1.mp3   (1.0 s)  = pig_idle.mp3
+FILE:    pig_oink_2.mp3   (1.2 s)  = pig_idle4.mp3
+TITLE:   Pig SFX Pack
+AUTHOR:  Vinrax (real name on profile: Vladislav Krotov)
+SOURCE:  https://opengameart.org/content/pig-sfx-pack
+LICENSE: CC BY 3.0. The author's notice asks for "proper credit... (name, email/website)".
+NOTE:    The author made these from a rubber pig toy recording, sped up.
+CHANGES: none (renamed only)
+ATTRIBUTION LINE (REQUIRED):
+"Pig SFX Pack" by Vladislav Krotov "Vinrax" (https://opengameart.org/users/vinrax), licensed CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/)
+
+FILE:    cow_moo.ogg   (1.6 s)  = Moo.ogg
+FILE:    goat_bleat.ogg   (1.0 s)  = Bleat.ogg (a baby goat / kid)
+TITLE:   Baby Animals - Sounds Pack
+AUTHOR:  Technopeasant. Recordings from Freesound: Moo is from felix.blume "Cow and calf"
+         (freesound.org/s/391026) and Bleat is from jsbarrett "Baby goat bleating"
+         (freesound.org/s/200333). Both source pages also say CC0.
+SOURCE:  https://opengameart.org/content/baby-animals-sounds-pack
+LICENSE: CC0 1.0
+CHANGES: none (renamed only)
+ATTRIBUTION LINE (optional): Animal sounds: Technopeasant, felix.blume, jsbarrett (CC0)
+
+--- Car / engine ---
+
+FILE:    engine_loop_idle.wav   (0.86 s loop, about 44 Hz)  = loop_0.wav
+FILE:    engine_loop_mid.wav    (0.68 s loop, about 65 Hz)  = loop_2.wav
+FILE:    engine_loop_high.wav   (0.63 s loop, about 77 Hz)  = loop_5.wav
+TITLE:   racing car engine sound loops
+AUTHOR:  domasx2 (remade from a public-domain pdsounds.org sample)
+SOURCE:  https://opengameart.org/content/racing-car-engine-sound-loops
+LICENSE: CC0 1.0
+NOTE:    The only difference between the files is pitch. In Godot you can also use one loop
+         and change pitch_scale with speed.
+CHANGES: none (renamed only)
+ATTRIBUTION LINE (optional): Engine loops by domasx2 (CC0)
+
+FILE:    engine_rev.ogg   (3.0 s, low-quality phone recording)  = Car_Acceleration.ogg
+TITLE:   Car Sound Effects Pack (Low Quality)
+AUTHOR:  GGBotNet
+SOURCE:  https://opengameart.org/content/car-sound-effects-pack-low-quality
+LICENSE: CC0 1.0
+CHANGES: none (renamed only)
+ATTRIBUTION LINE (optional): Car sounds by GGBotNet (CC0)
+NOTE:    The raw pack also has Car_Engine_Loop(.ogg/_2), Car_Horn, door, hood and trunk sounds:
+         assets/_downloads/audio/oga/car-sound-effects-pack-low-quality/x/
+
+FILE:    engine_start.wav   (1.65 s)  = generic_car_startengine.wav
+TITLE:   Car engine start 01
+AUTHOR:  looneybits
+SOURCE:  https://opengameart.org/content/car-engine-start-01
+LICENSE: CC0 1.0
+CHANGES: none (renamed only)
+ATTRIBUTION LINE (optional): Engine start by looneybits (CC0)
+
+FILE:    car_horn.wav          (0.60 s, one honk)
+FILE:    car_horn_double.wav   (2.00 s, two honks)
+TITLE:   Car Horn.wav
+AUTHOR:  15HPanska_Ruttner_Jan (originally on Freesound: https://freesound.org/people/15HPanska_Ruttner_Jan/sounds/461679/)
+SOURCE:  https://commons.wikimedia.org/wiki/File:Car_Horn.wav
+LICENSE: CC0 1.0
+CHANGES: trimmed (0.45-1.05 s and 0.45-2.45 s), converted from 24-bit to 16-bit, peak-normalized to -1 dBFS, short fades added
+ATTRIBUTION LINE (optional): Car horn by 15HPanska_Ruttner_Jan (CC0)
+
+--- Christmas / shop ---
+
+FILE:    jingle_bells_shake.wav         (2.5 s)
+FILE:    jingle_bells_shake_short.wav   (0.75 s)
+TITLE:   Sleigh bells.wav
+AUTHOR:  The Midnite Wolf (own recording, AKG C414)
+SOURCE:  https://commons.wikimedia.org/wiki/File:Sleigh_bells.wav
+LICENSE: CC0 1.0
+CHANGES: trimmed (4.70-7.20 s and 4.70-5.45 s of the original), 24-bit to 16-bit, peak-normalized to -3 dBFS (the original is very quiet), fades added
+ATTRIBUTION LINE (optional): Sleigh bells by The Midnite Wolf (CC0)
+
+FILE:    cash_register_kaching.wav   (1.7 s)
+TITLE:   Mix of two CC0 sounds, made for this game. No real cash-register "ka-ching"
+         under an allowed license was found.
+SOURCES: "Correct Bell" by Fupi, https://opengameart.org/content/correct-bell (CC0 1.0)
+         "Purchasing Sound Effect" by Spring Spring, https://opengameart.org/content/purchasing-sound-effect (CC0 1.0)
+LICENSE: CC0 1.0 (both sources are CC0)
+CHANGES: coins resampled 96 kHz to 44.1 kHz and trimmed; bell layered 0.12 s after the coins; normalized to -1 dBFS; fade-out
+ATTRIBUTION LINE (optional): Bell by Fupi, coins by Spring Spring (CC0)
+
+FILE:    coins_jingle.wav   (1.2 s)
+TITLE:   Purchasing Sound Effect (jingling coins)
+AUTHOR:  Spring Spring
+SOURCE:  https://opengameart.org/content/purchasing-sound-effect
+LICENSE: CC0 1.0
+CHANGES: resampled 96 kHz to 44.1 kHz, trimmed, normalized to -1 dBFS, fade-out
+ATTRIBUTION LINE (optional): Coins by Spring Spring (CC0)
+
+--- Snow ---
+
+FILE:    snow_splat_1.ogg   (0.52 s)  = mud_05.ogg
+FILE:    snow_splat_2.ogg   (0.49 s)  = mud_09.ogg
+FILE:    snow_splat_3.ogg   (0.36 s)  = mud_13.ogg
+TITLE:   25 CC0 mud sfx  (real recordings of mud, used here as a soft, wet snowball hit)
+AUTHOR:  rubberduck
+SOURCE:  https://opengameart.org/content/25-cc0-mud-sfx
+LICENSE: CC0 1.0
+NOTE:    These were picked by length without listening to them. Audition them first.
+         All 25 are in assets/_downloads/audio/oga/25-cc0-mud-sfx/x/
+CHANGES: none (renamed only)
+ATTRIBUTION LINE (optional): Mud/snow impacts by rubberduck (CC0)
+
+======================================================================
+ADDED 2026-11-09 (sound pass: footsteps, doors, ambience, alarms...)
+======================================================================
+--- Downloaded (all CC0, raw files in assets/_downloads/audio/oga/) ---
+
+FILE:    car_door_open.ogg (0.37 s), car_door_close.ogg (0.64 s), car_trunk.ogg (0.47 s)
+         = Car_Door_Open.ogg, Car_Door_Close.ogg, Car_Trunk_Open.ogg
+AUTHOR:  GGBotNet
+SOURCE:  https://opengameart.org/content/car-sound-effects-pack-low-quality
+LICENSE: CC0 1.0
+CHANGES: car_door_open and car_trunk normalized to -3 dBFS peak (re-encoded OGG); others unchanged
+
+FILE:    dog_bark.ogg (0.23 s) = Bark.ogg, horse_whinny.ogg (1.61 s) = Whinny.ogg, chick_peeps.ogg (0.70 s) = Peeps.ogg
+AUTHOR:  Technopeasant
+SOURCE:  https://opengameart.org/content/baby-animals-sounds-pack
+LICENSE: CC0 1.0
+CHANGES: none (renamed only)
+
+FILE:    shop_bell.ogg (0.62 s) = pleasing-bell.wav
+AUTHOR:  Spring Spring
+SOURCE:  https://opengameart.org/content/pleasing-bell-sound-effect
+LICENSE: CC0 1.0
+CHANGES: normalized to -3 dBFS peak (the original is very quiet), saved as OGG
+
+FILE:    coin_drop.ogg (1.42 s)
+AUTHOR:  Vinrax
+SOURCE:  https://opengameart.org/content/coin-drop
+LICENSE: CC0 1.0
+CHANGES: none
+
+--- Made for this game (procedural, tools/gen_sfx.py, no samples, no AI) ---
+wind_loop.wav, firework_1.wav, firework_2.wav, shop_alarm.wav, tire_squeal_loop.wav,
+snow_skid_loop.wav, water_pour.wav, whoosh.wav  (project-owned)
+
+Added in round 2 (also procedural, tools/gen_sfx.py, numpy only, no samples, no AI; project-owned):
+fire_crackle_loop.wav (campfire, 6 s seamless loop), owl_hoot.wav, wolf_howl.wav (night),
+splash.wav, reel_click.wav (ice fishing), gear_shift.wav (not used in the game yet)
+
+--- Copies with a short silence in front (assets/audio/padded/, made by tools/pad_attack.py) ---
+The engine fades every sound in over its first 10 ms, which swallowed the hit of very short
+sounds. These 76 files are the SAME recordings as their sources, with 24 ms of silence added
+in front and saved as WAV. Same author and licence as the source file:
+  impact-sounds_*.wav      = Kenney "Impact Sounds" (kenney.nl/assets/impact-sounds), CC0 1.0
+  interface-sounds_*.wav   = Kenney "Interface Sounds" (kenney.nl/assets/interface-sounds), CC0 1.0
+  sfx_splash.wav           = splash.wav (made for this game, see above)
+  sfx_pig_oink_2.wav       = pig_oink_2.mp3 from "Pig SFX Pack" by Vladislav Krotov "Vinrax",
+                             CC BY 3.0 (credit line above, REQUIRED).
+                             CHANGES: 24 ms of silence in front, volume raised by 8 dB.
+
+--- Place sounds (assets/audio/places/, 31 files) ---
+All made for this game by tools/gen_sfx_places.py (Python + numpy: sine and square waves,
+shaped noise; no samples, no recordings, no AI). Project-owned.
+  arcade:  arc_coin, arc_jump, arc_hit, arc_over, arc_high, arc_blip
+  casino:  slot_spin_loop, slot_stop, slot_win, wheel_tick, card_flip, card_shuffle, chip
+  rink:    skate, skate_stop, mug_clink, murmur_loop (cosy crowd murmur)
+  bar:     jazz_loop (20 s, 8 bars: walking bass, electric piano, vibraphone, brushes)
+  nature:  river_loop, city_night_loop
+  races:   race_beep, race_go, crowd_cheer
+  fights:  tumble, bear_growl, bear_roar
+  garage:  air_wrench, spray, spray_shake
+  guide:   nav_arrived, nav_set
+The cartoon punch uses impactPunch_medium_000-004 / impactPunch_heavy_000-004 from Kenney
+"Impact Sounds" (CC0 1.0, already listed above); padded copies in assets/audio/padded/.
+Young-animal calls are the grown-up recordings listed above, played at a higher pitch in the
+game (no new files).

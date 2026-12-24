@@ -1,0 +1,212 @@
+{
+ "fence": {
+  "id": "U7g0Wxpt63",
+  "title": "Fence",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/e53463b2-c5e8-4734-bc36-9ea8581ab148.glb",
+  "ai": false,
+  "tris": 324,
+  "tags": [
+   "fence"
+  ],
+  "category": "Objects",
+  "file": "fence.glb",
+  "page": "https://poly.pizza/m/U7g0Wxpt63"
+ },
+ "fence_2": {
+  "id": "e02PFKKhbr",
+  "title": "Fence",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/ee42b0f4-fbcd-425f-804e-02d791bc35f6.glb",
+  "ai": false,
+  "tris": 188,
+  "tags": [
+   "fence"
+  ],
+  "category": "Objects",
+  "file": "fence_2.glb",
+  "page": "https://poly.pizza/m/e02PFKKhbr"
+ },
+ "silo": {
+  "id": "5GhLrv5Ce3",
+  "title": "Silo",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/3944662c-ccdd-440d-94bf-a1e37624a536.glb",
+  "ai": false,
+  "tris": 1466,
+  "tags": [
+   "Farm"
+  ],
+  "category": "Objects",
+  "file": "silo.glb",
+  "page": "https://poly.pizza/m/5GhLrv5Ce3"
+ },
+ "open_barn": {
+  "id": "ZIdWHxYsUv",
+  "title": "Open Barn",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/42b1eade-d1dc-43c8-9769-cfc5ded6c3e6.glb",
+  "ai": false,
+  "tris": 1612,
+  "tags": [
+   "farm"
+  ],
+  "category": "Objects",
+  "file": "open_barn.glb",
+  "page": "https://poly.pizza/m/ZIdWHxYsUv"
+ },
+ "chicken_coop": {
+  "id": "DM0F8siLam",
+  "title": "ChickenCoop",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/3f01eddc-5941-42f5-acb7-363f9db61fd8.glb",
+  "ai": false,
+  "tris": 948,
+  "tags": [
+   "Building",
+   "Housing",
+   "Farm"
+  ],
+  "category": "Buildings",
+  "file": "chicken_coop.glb",
+  "page": "https://poly.pizza/m/DM0F8siLam"
+ },
+ "barn": {
+  "id": "vSqQNA7ez6",
+  "title": "Barn",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/e0ecaf1c-bff4-4f30-9a53-0cf0c1c90deb.glb",
+  "ai": false,
+  "tris": 2070,
+  "tags": [
+   "Nature",
+   "Outdoors",
+   "Building",
+   "Barn",
+   "farm"
+  ],
+  "category": "Nature",
+  "file": "barn.glb",
+  "page": "https://poly.pizza/m/vSqQNA7ez6"
+ },
+ "silo_house": {
+  "id": "ZgstejsAcN",
+  "title": "Silo House",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/82fa17f2-fd94-4cdc-8937-f01c5b6e23b8.glb",
+  "ai": false,
+  "tris": 2856,
+  "tags": [
+   "SIlo",
+   "Farm"
+  ],
+  "category": "Objects",
+  "file": "silo_house.glb",
+  "page": "https://poly.pizza/m/ZgstejsAcN"
+ },
+ "small_barn": {
+  "id": "aTcDP7UERC",
+  "title": "Small Barn",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/f8d23d79-6dfd-4667-a961-5b4dad5a32d6.glb",
+  "ai": false,
+  "tris": 1568,
+  "tags": [
+   "farm"
+  ],
+  "category": "Objects",
+  "file": "small_barn.glb",
+  "page": "https://poly.pizza/m/aTcDP7UERC"
+ },
+ "big_barn": {
+  "id": "q1N3xn2SpC",
+  "title": "Big Barn",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/613c3274-c1d2-409e-82f7-9ae4db261e56.glb",
+  "ai": false,
+  "tris": 3380,
+  "tags": [
+   "Building",
+   "Barn",
+   "Farm"
+  ],
+  "category": "Buildings",
+  "file": "big_barn.glb",
+  "page": "https://poly.pizza/m/q1N3xn2SpC"
+ },
+ "tower_windmill": {
+  "id": "52yaPyaAAG",
+  "title": "Tower Windmill",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/4807851f-46d4-4541-ae98-24ec0a525f0c.glb",
+  "ai": false,
+  "tris": 4464,
+  "tags": [
+   "Tower",
+   "Windmill"
+  ],
+  "category": "Buildings",
+  "file": "tower_windmill.glb",
+  "page": "https://poly.pizza/m/52yaPyaAAG"
+ },
+ "water_tower": {
+  "id": "tMK8bhapAK",
+  "title": "Water Tower",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/abaa700a-0aaf-4baa-aa8b-b29d1fc12a0a.glb",
+  "ai": false,
+  "tris": 1158,
+  "tags": [
+   "Water Tower",
+   "Storage",
+   "Structure"
+  ],
+  "category": "Buildings (Architecture)",
+  "file": "water_tower.glb",
+  "page": "https://poly.pizza/m/tMK8bhapAK"
+ },
+ "well": {
+  "id": "QlqncKYxXb",
+  "title": "Well",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/0e044203-f62e-4dad-ad3e-c3cb6cb393ac.glb",
+  "ai": false,
+  "tris": 1870,
+  "tags": [
+   "well well"
+  ],
+  "category": "Objects",
+  "file": "well.glb",
+  "page": "https://poly.pizza/m/QlqncKYxXb"
+ },
+ "windmill_small": {
+  "id": "WUbU1Nct2W",
+  "title": "Windmill",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/6bf79810-ea32-4451-84e9-221e69020a40.glb",
+  "ai": false,
+  "tris": 1714,
+  "tags": [
+   "Machine",
+   "Engine",
+   "Motor",
+   "Turbine"
+  ],
+  "category": "Buildings",
+  "file": "windmill_small.glb",
+  "page": "https://poly.pizza/m/WUbU1Nct2W"
+ }
+}

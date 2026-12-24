@@ -1,0 +1,131 @@
+{
+ "pine_tree_snow": {
+  "id": "17vQv2X5rh",
+  "title": "Pine Tree with Snow",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/1e077c40-f8df-4322-9faf-964faecc5860.glb",
+  "ai": false,
+  "tris": 1695,
+  "tags": [
+   "Elf",
+   "Plant"
+  ],
+  "category": "Nature",
+  "file": "pine_tree_snow.glb",
+  "page": "https://poly.pizza/m/17vQv2X5rh"
+ },
+ "rock_snow": {
+  "id": "eZRzCg5BcR",
+  "title": "Rock Snow",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/3d9f39ed-af7d-491a-90a3-957036099b1d.glb",
+  "ai": false,
+  "tris": 118,
+  "tags": [
+   "Rock"
+  ],
+  "category": "Nature",
+  "file": "rock_snow.glb",
+  "page": "https://poly.pizza/m/eZRzCg5BcR"
+ },
+ "bush_snow": {
+  "id": "H4IEAwYl1z",
+  "title": "Bush Snow",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/84e3f229-b276-4766-8846-a8d70beef332.glb",
+  "ai": false,
+  "tris": 338,
+  "tags": [
+   "Nature",
+   "Outdoors"
+  ],
+  "category": "Nature",
+  "file": "bush_snow.glb",
+  "page": "https://poly.pizza/m/H4IEAwYl1z"
+ },
+ "dead_tree_snow": {
+  "id": "PILl2nbDNz",
+  "title": "Dead Tree with Snow",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/4cfe60b4-042a-44fa-881d-0a3ed5adce04.glb",
+  "ai": false,
+  "tris": 1008,
+  "tags": [
+   "tree"
+  ],
+  "category": "Nature",
+  "file": "dead_tree_snow.glb",
+  "page": "https://poly.pizza/m/PILl2nbDNz"
+ },
+ "birch_tree_snow": {
+  "id": "R4NgnzZHcK",
+  "title": "Birch Tree with Snow",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/6f6529a3-2385-4781-96f2-802cf2c6e832.glb",
+  "ai": false,
+  "tris": 1806,
+  "tags": [
+   "Rose",
+   "Plant",
+   "Outdoors"
+  ],
+  "category": "Nature",
+  "file": "birch_tree_snow.glb",
+  "page": "https://poly.pizza/m/R4NgnzZHcK"
+ },
+ "birch_tree_dead_snow": {
+  "id": "kTL2WYKIPh",
+  "title": "Birch Tree Dead Snow",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/45c5c226-3830-492e-b308-7c2eeff3f101.glb",
+  "ai": false,
+  "tris": 1718,
+  "tags": [
+   "Tree",
+   "Branch",
+   "Winter"
+  ],
+  "category": "Nature",
+  "file": "birch_tree_dead_snow.glb",
+  "page": "https://poly.pizza/m/kTL2WYKIPh"
+ },
+ "pickup_truck": {
+  "id": "qn4grQgHm8",
+  "title": "Pickup Truck",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/4e925a01-dbb8-4aab-848b-221306b835ea.glb",
+  "ai": false,
+  "tris": 4160,
+  "tags": [
+   "Pickup Truck",
+   "Vehicle",
+   "Classic Car"
+  ],
+  "category": "Transport",
+  "file": "pickup_truck.glb",
+  "page": "https://poly.pizza/m/qn4grQgHm8"
+ },
+ "market_cart": {
+  "id": "l7bDe7ak6j",
+  "title": "Cart",
+  "author": "Quaternius",
+  "licence": "CC0 1.0",
+  "glb": "https://static.poly.pizza/94b32c91-4d46-4172-aadd-10176a4eb543.glb",
+  "ai": false,
+  "tris": 2659,
+  "tags": [
+   "cart",
+   "Stall"
+  ],
+  "category": "Objects",
+  "file": "market_cart.glb",
+  "page": "https://poly.pizza/m/l7bDe7ak6j"
+ }
+}

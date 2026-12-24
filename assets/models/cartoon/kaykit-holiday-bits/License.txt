@@ -1,0 +1,9 @@
+KayKit : Holiday Bits (1.0) - FREE tier
+Created/distributed by Kay Lousberg (www.kaylousberg.com)
+Source: https://kaylousberg.itch.io/holiday-bits (downloaded 2026-11-09 via the official "No thanks, just take me to the downloads" flow)
+
+License: Creative Commons Zero v1.0 Universal (CC0) - as stated on the itch.io page:
+"Free for personal and commercial use, no attribution required. (CC0 Licensed)"
+Page also states: "No generative AI was used".
+(The free zip ships without a License.txt; this note records the page licence.)
+Optional credit: Kay Lousberg, www.kaylousberg.com

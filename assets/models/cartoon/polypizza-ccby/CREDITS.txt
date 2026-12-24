@@ -1,0 +1,9 @@
+These 4 models are CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - the game's credits screen MUST show these lines:
+
+Pine Tree with Snow by Chris Lee [CC-BY 3.0] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/3pWKPFASEn-) - rescaled
+Snowy Trees by Daniel Melchior [CC-BY 3.0] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/4yANmlVa-5p) - rescaled
+Tractor by Poly by Google [CC-BY 3.0] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/eiXGnD1wN5q) - rescaled
+Wagon by Poly by Google [CC-BY 3.0] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/9J0ma6qneqK) - rescaled
+
+Changes: pine_tree_snow_chrislee.glb and snowy_trees_melchior.glb scaled x6, tractor_polygoogle.glb x0.25, wagon_polygoogle.glb x0.002 (baked into the mesh, base moved to Y=0) so all four are in metres and sit on Y=0.
+Originals: assets/_downloads/cartoon/polypizza/polypizza-ccby/ (downloaded 2026-11-09; licence field checked on each Poly Pizza page, no AI tags).

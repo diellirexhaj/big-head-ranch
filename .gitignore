@@ -1,0 +1,11 @@
+*.blend1
+*.tmp
+.godot/
+__pycache__/
+assets/_downloads/
+builds/
+logs/
+shots/
+tools/godot/
+marketing/_build/
+/movies/

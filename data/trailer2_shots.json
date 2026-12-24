@@ -1,0 +1,206 @@
+{
+ "about": "Trailer 2 edit list. Shots in film order; each lasts a whole number of beats of data/trailer2_beats.json. 'on' = the phrase label the cut must land on (checked by tools/trailer2_edit.py). Takes are filmed by scripts/trailer2.gd (one function per shot name). At most three captions; they pop on the cut and stay for 'cap_beats' beats.",
+ "start_beat": 131,
+ "end_hold": 2.6,
+ "fade_in_frames": 18,
+ "fade_out_frames": 30,
+ "lead": 45,
+ "spare": 12,
+ "shots": [
+  {
+   "name": "dawn",
+   "beats": 5,
+   "on": "fill",
+   "lead": 75
+  },
+  {
+   "name": "babies",
+   "beats": 4,
+   "on": "verse"
+  },
+  {
+   "name": "chores",
+   "beats": 4,
+   "on": "verse"
+  },
+  {
+   "name": "town",
+   "beats": 4,
+   "on": "verse",
+   "lead": 75
+  },
+  {
+   "name": "pickup",
+   "beats": 2,
+   "on": "bells on bob-tail ring",
+   "lead": 60
+  },
+  {
+   "name": "zephyr",
+   "beats": 2,
+   "on": "verse",
+   "lead": 60
+  },
+  {
+   "name": "drift",
+   "beats": 2,
+   "on": "verse",
+   "lead": 75
+  },
+  {
+   "name": "snowball",
+   "beats": 2,
+   "on": "verse"
+  },
+  {
+   "name": "sled",
+   "beats": 2,
+   "on": "verse",
+   "lead": 60
+  },
+  {
+   "name": "fishing",
+   "beats": 2,
+   "on": "verse"
+  },
+  {
+   "name": "market",
+   "beats": 2,
+   "on": "verse"
+  },
+  {
+   "name": "lights",
+   "beats": 2,
+   "on": "verse",
+   "lead": 60
+  },
+  {
+   "name": "race_pass",
+   "beats": 2,
+   "on": "jingle bells",
+   "lead": 75
+  },
+  {
+   "name": "race_side",
+   "beats": 2,
+   "on": "jingle bells",
+   "lead": 75
+  },
+  {
+   "name": "race_corner",
+   "beats": 4,
+   "on": "jingle all the way",
+   "lead": 75,
+   "caption": "Race your friends",
+   "cap_beats": 4,
+   "cap_pos": "top"
+  },
+  {
+   "name": "casino",
+   "beats": 1,
+   "on": "oh what fun",
+   "lead": 50
+  },
+  {
+   "name": "arcade",
+   "beats": 1,
+   "on": "oh what fun"
+  },
+  {
+   "name": "jazz",
+   "beats": 1,
+   "on": "(it is to ride)",
+   "lead": 50
+  },
+  {
+   "name": "cinema",
+   "beats": 1,
+   "on": "(it is to ride)"
+  },
+  {
+   "name": "boutique",
+   "beats": 1,
+   "on": "in a one horse"
+  },
+  {
+   "name": "diner",
+   "beats": 1,
+   "on": "in a one horse"
+  },
+  {
+   "name": "cafe",
+   "beats": 1,
+   "on": "(open sleigh, hey!)"
+  },
+  {
+   "name": "shop",
+   "beats": 1,
+   "on": "(open sleigh, hey!)"
+  },
+  {
+   "name": "city",
+   "beats": 2,
+   "on": "jingle bells",
+   "lead": 75
+  },
+  {
+   "name": "chase",
+   "beats": 2,
+   "on": "jingle bells",
+   "lead": 75,
+   "caption": "Outrun the Sheriff",
+   "cap_beats": 2
+  },
+  {
+   "name": "bear",
+   "beats": 4,
+   "on": "jingle all the way",
+   "lead": 60,
+   "caption": "Pick a fight with a bear",
+   "cap_beats": 4,
+   "cap_pos": "top"
+  },
+  {
+   "name": "rink",
+   "beats": 2,
+   "on": "oh what fun",
+   "lead": 60
+  },
+  {
+   "name": "castle",
+   "beats": 2,
+   "on": "(it is to ride)",
+   "lead": 60
+  },
+  {
+   "name": "crew",
+   "beats": 2,
+   "on": "in a one horse",
+   "lead": 60
+  },
+  {
+   "name": "nightst",
+   "beats": 2,
+   "on": "(open sleigh)",
+   "lead": 60
+  },
+  {
+   "name": "party",
+   "beats": 4,
+   "on": "ending",
+   "lead": 75
+  },
+  {
+   "name": "sky",
+   "beats": 3,
+   "on": "ending",
+   "lead": 45
+  },
+  {
+   "name": "endcard",
+   "beats": 0,
+   "on": "ending",
+   "lead": 60
+  }
+ ]
+}
