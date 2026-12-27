@@ -76,7 +76,7 @@ smaller map: add `--oldmap` to the game's start options in the script.
 
 ## How it was made
 
-Designed and playtested by [diellirexhaj](https://github.com/diellirexhaj). The code and the Blender scripts were written with Claude Code.
+Designed and playtested by [diellirexhaj](https://github.com/diellirexhaj).
 No AI-generated pictures, models or music: the game's own models are built by scripts, the rest comes from the artists in the
 [credits](CREDITS.md).
 

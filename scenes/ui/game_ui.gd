@@ -4296,7 +4296,7 @@ func _opt_cycle(parent: Control, label: String, key: String, values: Array, name
 ## Credits screen text. A line starting with "## " is a section heading; blank lines split
 ## paragraphs. To credit a new asset, add its line (CC BY assets need their exact attribution).
 const CREDITS_TEXT := """## Big Head Ranch
-Full version. Game design by the Big Head Ranch designer. Code, models and shaders built with Claude Code.
+Full version. Game design by the Big Head Ranch designer.
 Made with Godot Engine 4.7 (MIT license) and GodotSteam 4.24 (MIT license).
 
 ## Music (CC BY 4.0)
